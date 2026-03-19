@@ -1,4 +1,4 @@
-# UI Forge
+# CommerceOS
 
 ## Project Overview
 

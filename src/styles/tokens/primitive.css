@@ -1,14 +1,33 @@
 :root {
-  --green-500: #7cff4f;
-  --green-600: #6ee645;
-  --green-700: #5dcc38;
+  /* Primitive, brand */
+  --white: oklch(1 0 0);
 
-  --gray-900: #1a1a1a;
-  --gray-800: #262626;
-  --gray-700: #3a3a3a;
+  --neon-50: oklch(0.985 0.02 145);
+  --neon-100: oklch(0.965 0.05 145);
+  --neon-200: oklch(0.93 0.09 145);
+  --neon-300: oklch(0.87 0.15 145);
+  --neon-400: oklch(0.8 0.22 145);
+  --neon-500: oklch(0.72 0.27 145);
+  --neon-600: oklch(0.64 0.24 145);
+  --neon-700: oklch(0.56 0.2 145);
 
-  --white: #ffffff;
-  --gray-200: #d4d4d4;
+  --charcoal-50: oklch(0.97 0.004 260);
+  --charcoal-100: oklch(0.93 0.004 260);
+  --charcoal-200: oklch(0.86 0.006 260);
+  --charcoal-300: oklch(0.74 0.008 260);
+  --charcoal-400: oklch(0.58 0.01 260);
+  --charcoal-500: oklch(0.42 0.01 260);
+  --charcoal-600: oklch(0.3 0.01 260);
+  --charcoal-700: oklch(0.22 0.01 260);
+  --charcoal-800: oklch(0.16 0.01 260);
+  --charcoal-900: oklch(0.12 0.01 260);
 
-  --red-500: #ff5c5c;
+  --red-500: oklch(0.62 0.23 27);
+  --red-600: oklch(0.68 0.22 27);
+
+  --amber-500: oklch(0.76 0.17 80);
+  --blue-500: oklch(0.68 0.16 240);
+  --teal-500: oklch(0.7 0.16 185);
+
+  --radius: 0.75rem;
 }
